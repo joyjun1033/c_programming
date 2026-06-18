@@ -1,0 +1,17 @@
+{
+    "editor.tabSize": 3,
+    "editor.fontSize": 14,
+    "terminal.integrated.defaultProfile.windows": "Command Prompt",
+    "code-runner.saveFileBeforeRun": true,
+    "code-runner.runInTerminal": true,
+    "terminal.integrated.profiles.windows": {
+        "Command Prompt": {
+            "path": [
+                "${env:windir}\\Sysnative\\cmd.exe",
+                "${env:windir}\\System32\\cmd.exe"
+            ],
+            "args": ["/K", "chcp 65001"],
+            "icon": "terminal-cmd"
+        },
+    }
+}
